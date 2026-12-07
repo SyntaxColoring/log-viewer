@@ -1,5 +1,3 @@
-import { type JSX } from "react";
-
 import { Button } from "@/shadcn/components/ui/button";
 import {
   Dialog,
@@ -9,6 +7,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/shadcn/components/ui/dialog";
+import { type JSX } from "react";
 
 export function ImportErrorOverlay({
   fileName,

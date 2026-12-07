@@ -1,6 +1,5 @@
-import { type ComponentPropsWithoutRef } from "react";
-
 import { cn } from "@/shadcn/lib/utils";
+import { type ComponentPropsWithoutRef } from "react";
 
 /** A styled link. */
 export function A({ className, ...props }: ComponentPropsWithoutRef<"a">) {

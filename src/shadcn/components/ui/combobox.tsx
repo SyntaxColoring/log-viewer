@@ -1,6 +1,3 @@
-import { Combobox as ComboboxPrimitive } from "@base-ui/react"
-import * as React from "react"
-
 import { Button } from "@/shadcn/components/ui/button"
 import {
   InputGroup,
@@ -9,7 +6,9 @@ import {
   InputGroupInput,
 } from "@/shadcn/components/ui/input-group"
 import { cn } from "@/shadcn/lib/utils"
+import { Combobox as ComboboxPrimitive } from "@base-ui/react"
 import { CheckIcon, ChevronDownIcon, XIcon } from "lucide-react"
+import * as React from "react"
 
 const Combobox = ComboboxPrimitive.Root
 

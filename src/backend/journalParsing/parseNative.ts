@@ -4,8 +4,7 @@ const EQUALS = "=".charCodeAt(0);
 const NEWLINE = "\n".charCodeAt(0);
 
 export type NativeParseEvent =
-  | { type: "field"; name: string; value: string }
-  | { type: "entryComplete" };
+  { type: "field"; name: string; value: string } | { type: "entryComplete" };
 
 export default async function* parseNativeFile(
   stream: ReadableStream<Uint8Array>,

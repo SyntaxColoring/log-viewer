@@ -1,11 +1,10 @@
-import { type JSX } from "react";
-
 import { Dialog, DialogContent } from "@/shadcn/components/ui/dialog";
 import {
   Progress,
   ProgressLabel,
   ProgressValue,
 } from "@/shadcn/components/ui/progress";
+import { type JSX } from "react";
 
 export function ImportProgressOverlay({
   fileName,

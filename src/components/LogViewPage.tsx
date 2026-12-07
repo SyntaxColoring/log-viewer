@@ -1,20 +1,20 @@
+import {
+  UNDERLYING_RAW_FIELDS,
+  type LogEntry,
+  type LogSearcher,
+} from "@/backend";
+import { Button } from "@/shadcn/components/ui/button";
 import { X } from "lucide-react";
 import React, { type JSX } from "react";
 import { Group, Panel } from "react-resizable-panels";
 
-import {
-  type LogEntry,
-  type LogSearcher,
-  UNDERLYING_RAW_FIELDS,
-} from "@/backend";
-import { Button } from "@/shadcn/components/ui/button";
 import { Datetime } from "./Datetime";
 import { FieldList } from "./FieldList";
 import FileImportButton from "./FileImportButton";
 import {
   DEFAULT_PRIORITY,
-  type FilterFieldValues,
   LogFiltersPopover,
+  type FilterFieldValues,
 } from "./LogFiltersPopover";
 import { LogView, type LogViewColumn, type LogViewHandle } from "./LogView";
 import MarkedText from "./MarkedText";
@@ -128,17 +128,17 @@ export function LogViewPage({
       searchResult.state === "noSearch"
         ? { type: "noStatus" as const }
         : searchResult.state === "inProgress"
-        ? { type: "progress" as const }
-        : searchResult.state === "complete" &&
-          searchResult.resultEntryNumbers.length === 0
-        ? { type: "noMatches" as const }
-        : {
-            type: "matches" as const,
-            matchCount:
-              searchResult.state === "complete"
-                ? searchResult.resultEntryNumbers.length
-                : 0,
-          },
+          ? { type: "progress" as const }
+          : searchResult.state === "complete" &&
+              searchResult.resultEntryNumbers.length === 0
+            ? { type: "noMatches" as const }
+            : {
+                type: "matches" as const,
+                matchCount:
+                  searchResult.state === "complete"
+                    ? searchResult.resultEntryNumbers.length
+                    : 0,
+              },
     onQueryChange: setSearchQuery,
   };
 

@@ -1,6 +1,5 @@
-import { Fragment, type JSX } from "react";
-
 import { findAllMatches } from "@/backend";
+import { Fragment, type JSX } from "react";
 
 /**
  * Renders the bare `text`, with the matching parts wrapped in `<mark>`.

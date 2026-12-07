@@ -1,6 +1,6 @@
+import { buildLogSearcher, type LogSearcher } from "@/backend";
 import React from "react";
 
-import { type LogSearcher, buildLogSearcher } from "@/backend";
 import { DropFileOverlay } from "./components/DropFileOverlay";
 import { HomePage } from "./components/HomePage";
 import { ImportErrorOverlay } from "./components/ImportErrorOverlay";

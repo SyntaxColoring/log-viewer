@@ -1,6 +1,4 @@
-import { ListFilter, ListFilterPlus } from "lucide-react";
-import { type JSX } from "react";
-
+import type { SyslogPriority } from "@/backend";
 import { Button } from "@/shadcn/components/ui/button";
 import {
   Combobox,
@@ -36,8 +34,8 @@ import {
   SelectValue,
 } from "@/shadcn/components/ui/select";
 import { cn } from "@/shadcn/lib/utils";
-
-import type { SyslogPriority } from "@/backend";
+import { ListFilter, ListFilterPlus } from "lucide-react";
+import { type JSX } from "react";
 
 const PRIORITY_LABELS = [
   "emerg",
