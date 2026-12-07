@@ -5,10 +5,10 @@
 
 import { open } from "node:fs/promises";
 import path from "node:path";
+
 import { expect, test } from "vitest";
 
-import type { NativeParseEvent } from "./parseNative";
-import parseNativeFile from "./parseNative";
+import parseNativeFile, { type NativeParseEvent } from "./parseNative";
 
 const testCases: { filename: string; expectedEvents: NativeParseEvent[] }[] = [
   {

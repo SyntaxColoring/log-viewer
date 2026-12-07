@@ -1,8 +1,8 @@
 {
   "folders": [
     {
-      "path": "."
-    }
+      "path": ".",
+    },
   ],
   "settings": {
     // Tab settings should match Prettier's config.
@@ -15,10 +15,10 @@
             // In Sublime Text, show all ESLint violations as warnings.
             // The true ESLint configuration usually reports them as errors,
             // which is disruptive while coding.
-            { "rule": "*", "severity": "warn" }
-          ]
-        }
-      }
-    }
-  }
+            { "rule": "*", "severity": "warn" },
+          ],
+        },
+      },
+    },
+  },
 }

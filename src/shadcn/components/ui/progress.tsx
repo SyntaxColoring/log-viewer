@@ -1,6 +1,5 @@
-import { Progress as ProgressPrimitive } from "@base-ui/react/progress"
-
 import { cn } from "@/shadcn/lib/utils"
+import { Progress as ProgressPrimitive } from "@base-ui/react/progress"
 
 function Progress({
   className,

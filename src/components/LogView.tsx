@@ -1,13 +1,10 @@
-import React from "react";
-
 import {
   type LogEntry,
   type LogSearcher,
   type SyslogPriority,
 } from "@/backend";
-
 import clsx from "clsx";
-import {
+import React, {
   useCallback,
   useImperativeHandle,
   useRef,
@@ -18,7 +15,6 @@ import {
   type Ref,
 } from "react";
 import { useMove } from "react-aria";
-
 import { Virtuoso, type ListItem, type VirtuosoHandle } from "react-virtuoso";
 
 import { binarySearch } from "../util/binarySearch";
