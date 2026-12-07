@@ -1,4 +1,4 @@
-import { type JSX } from "react";
+import type { JSX } from "react";
 
 export function Datetime({ date }: { date: Date }): JSX.Element {
   const isoString = date.toISOString();

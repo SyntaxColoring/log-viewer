@@ -131,25 +131,25 @@ if (import.meta.vitest) {
 
   it("rejects entry numbers below 0", () => {
     const postingList = new PostingList();
-    expect(() => postingList.appendEntryNumber(-1)).toThrow(
-      "entryNumber out of range.",
-    );
+    expect(() => {
+      postingList.appendEntryNumber(-1);
+    }).toThrow("entryNumber out of range.");
   });
 
   it("rejects entry numbers that are too large", () => {
     const postingList = new PostingList();
     const expectedMaximum = 0b00111111_11111111_11111111_11111111;
     postingList.appendEntryNumber(expectedMaximum); // Should not throw.
-    expect(() => postingList.appendEntryNumber(expectedMaximum + 1)).toThrow(
-      "entryNumber out of range.",
-    );
+    expect(() => {
+      postingList.appendEntryNumber(expectedMaximum + 1);
+    }).toThrow("entryNumber out of range.");
   });
 
   it("rejects entry numbers that are not monotonically increasing", () => {
     const postingList = new PostingList();
     postingList.appendEntryNumber(10);
-    expect(() => postingList.appendEntryNumber(9)).toThrow(
-      "entryNumber not monotonically increasing.",
-    );
+    expect(() => {
+      postingList.appendEntryNumber(9);
+    }).toThrow("entryNumber not monotonically increasing.");
   });
 }

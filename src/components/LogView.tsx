@@ -1,8 +1,4 @@
-import {
-  type LogEntry,
-  type LogSearcher,
-  type SyslogPriority,
-} from "@/backend";
+import type { LogEntry, LogSearcher, SyslogPriority } from "@/backend";
 import clsx from "clsx";
 import React, {
   useCallback,
@@ -126,12 +122,12 @@ function Header(props: HeaderProps): JSX.Element {
             key={column.field}
             text={column.header}
             isResizable={index < columns.length - 1}
-            onResizeDrag={(dragAmount) =>
+            onResizeDrag={(dragAmount) => {
               setColumnWidth(
                 column.field,
                 (currentWidth) => currentWidth + dragAmount,
-              )
-            }
+              );
+            }}
           />
         ))}
       </div>

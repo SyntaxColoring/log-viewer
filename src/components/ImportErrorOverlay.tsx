@@ -7,7 +7,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/shadcn/components/ui/dialog";
-import { type JSX } from "react";
+import type { JSX } from "react";
 
 export function ImportErrorOverlay({
   fileName,

@@ -68,7 +68,9 @@ export function SearchBar({
         type="search"
         placeholder={placeholder}
         value={query}
-        onChange={(event) => onQueryChange(event.target.value)}
+        onChange={(event) => {
+          onQueryChange(event.target.value);
+        }}
       />
       <InputGroupAddon align="inline-end">
         <StatusPart status={status} />
