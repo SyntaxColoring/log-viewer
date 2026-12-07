@@ -67,11 +67,8 @@ const LOG_VIEW_COLUMNS: LogViewColumn[] = [
     field: "message",
     header: "Message",
     render: ({ entry, query }) => (
-      <span title={entry.validatedFields.message ?? ""}>
-        <MarkedText
-          text={entry.validatedFields.message ?? ""}
-          query={query ?? ""}
-        />
+      <span title={entry.validatedFields.message}>
+        <MarkedText text={entry.validatedFields.message} query={query ?? ""} />
       </span>
     ),
   },
@@ -129,15 +126,11 @@ export function LogViewPage({
         ? { type: "noStatus" as const }
         : searchResult.state === "inProgress"
           ? { type: "progress" as const }
-          : searchResult.state === "complete" &&
-              searchResult.resultEntryNumbers.length === 0
+          : searchResult.resultEntryNumbers.length === 0
             ? { type: "noMatches" as const }
             : {
                 type: "matches" as const,
-                matchCount:
-                  searchResult.state === "complete"
-                    ? searchResult.resultEntryNumbers.length
-                    : 0,
+                matchCount: searchResult.resultEntryNumbers.length,
               },
     onQueryChange: setSearchQuery,
   };
@@ -199,7 +192,7 @@ export function LogViewPage({
           <>
             <pre className="w-full overflow-x-auto">
               <MarkedText
-                text={selectedEntry.validatedFields.message ?? ""}
+                text={selectedEntry.validatedFields.message}
                 query={searchQuery}
               />
             </pre>
@@ -280,7 +273,7 @@ function useSelectedEntry(
     setSelectedEntry(null);
 
     const load = async () => {
-      let entry: LogEntry | null = null;
+      let entry: LogEntry | null;
       if (selectedEntryNumber === null) entry = null;
       else [entry] = await searcher.getEntries([selectedEntryNumber]);
       if (!ignore) setSelectedEntry(entry);
@@ -332,6 +325,7 @@ function useSearchLogFocusToggleShortcut(
   }, [logViewRef, searchBarRef]);
 
   return typeof navigator !== "undefined" &&
+    // eslint-disable-next-line @typescript-eslint/no-deprecated -- No widely supported replacement yet.
     /(Mac|iPhone|iPad|iPod)/i.test(navigator.platform)
     ? "⌘K"
     : "Ctrl+K";

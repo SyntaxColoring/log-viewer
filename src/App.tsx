@@ -53,7 +53,7 @@ export default function App() {
         });
         setPendingImport(null);
       },
-      (exception) => {
+      (exception: unknown) => {
         if (latestImportId.current !== importId) return;
         setPendingImport({
           status: "error",
@@ -107,7 +107,9 @@ export default function App() {
         <ImportErrorOverlay
           fileName={pendingImport.fileName}
           message={pendingImport.message}
-          onDismiss={() => setPendingImport(null)}
+          onDismiss={() => {
+            setPendingImport(null);
+          }}
         />
       )}
       <DropFileOverlay isVisible={isDragOverlayVisible} />

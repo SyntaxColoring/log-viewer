@@ -1,5 +1,5 @@
 import { FileUp } from "lucide-react";
-import { type JSX } from "react";
+import type { JSX } from "react";
 
 import { cn } from "../shadcn/lib/utils";
 

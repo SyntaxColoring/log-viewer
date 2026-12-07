@@ -1,5 +1,5 @@
 import { FileText, SquareDashedMousePointer } from "lucide-react";
-import { type JSX } from "react";
+import type { JSX } from "react";
 
 import { A } from "./A";
 import FileImportButton from "./FileImportButton";

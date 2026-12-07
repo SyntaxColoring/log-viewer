@@ -35,7 +35,7 @@ import {
 } from "@/shadcn/components/ui/select";
 import { cn } from "@/shadcn/lib/utils";
 import { ListFilter, ListFilterPlus } from "lucide-react";
-import { type JSX } from "react";
+import type { JSX } from "react";
 
 const PRIORITY_LABELS = [
   "emerg",

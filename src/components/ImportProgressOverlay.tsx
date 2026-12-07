@@ -4,7 +4,7 @@ import {
   ProgressLabel,
   ProgressValue,
 } from "@/shadcn/components/ui/progress";
-import { type JSX } from "react";
+import type { JSX } from "react";
 
 export function ImportProgressOverlay({
   fileName,
